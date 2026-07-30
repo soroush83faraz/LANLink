@@ -1,5 +1,7 @@
 # LANLink
 
+> **Status:** active development (`v0.5.0-dev`) — interfaces and protocol may still change.
+
 LANLink is a local-network file transfer and communication system. Trusted
 devices pair, authenticate, and transfer files over a LAN, Wi-Fi network, or
 mobile hotspot — no cloud, no accounts.
